@@ -43,6 +43,6 @@ Phase 1 and Phase 2 had a frontend build and live API checks recorded before Mil
 
 ## Git and deployment
 
-The project folder is not a Git repository (`git rev-parse --show-toplevel` failed), so no Git status or commit could be produced. No `.env` files or secrets were added to a commit.
+The original local project history is retained locally on `local-project-history`. Published `main` is based on the existing GitHub `main` history and contains the complete backend and frontend source. The local YOLO weights and TypeScript build metadata are excluded from the published tree; `.env` files, virtual environments, upload data, frontend dependencies and build output are also excluded.
 
 Deployment is not configured or verified. Before deployment, set an explicit `DATABASE_URL`, configure allowed frontend origins, provide persistent private file storage, supply the model weights, and add authentication. Hosting memory, CPU time and persistent model/upload storage need testing on the selected platform.

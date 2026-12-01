@@ -1,0 +1,4 @@
+-r requirements-phase2.txt
+Pillow==11.3.0
+ultralytics-opencv-headless==8.4.216
+python-dateutil>=2.9,<3.0
